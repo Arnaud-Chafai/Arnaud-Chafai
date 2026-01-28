@@ -42,10 +42,20 @@ Análisis de reseñas de Netflix usando scraping, NLP y LLMs para generar resúm
 
 ### Lenguajes
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
 
-### IA & Machine Learning
+### IA & LLMs
 ![Claude](https://img.shields.io/badge/-Claude-191919?style=flat&logo=anthropic&logoColor=white)
+![OpenAI](https://img.shields.io/badge/-OpenAI-412991?style=flat&logo=openai&logoColor=white)
+![LangGraph](https://img.shields.io/badge/-LangGraph-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![LangChain](https://img.shields.io/badge/-LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
+
+### Frameworks & Backend
+![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white)
+
+### Data Science & ML
 ![Scikit-learn](https://img.shields.io/badge/-Scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
 ![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat&logo=numpy&logoColor=white)
@@ -75,8 +85,9 @@ Análisis de reseñas de Netflix usando scraping, NLP y LLMs para generar resúm
 
 - 🔬 **Data Science & Analytics** - EDA, Feature Engineering, Visualización
 - 🤖 **Machine Learning** - Modelos predictivos, Classification, Regression
-- 💬 **NLP & LLMs** - Análisis de sentimiento, Text Processing, Claude AI
-- 🏗️ **AI Agents** - Arquitectura MCP, Agentes autónomos
+- 💬 **NLP & LLMs** - Claude, OpenAI, LangGraph, Sentiment Analysis
+- 🏗️ **AI Agents** - MCP Architecture, LangGraph, Agentes autónomos
+- 🚀 **Backend Development** - FastAPI, Docker, API REST
 - 📊 **Trading & Finance** - Backtesting, Estrategias cuantitativas
 
 ---
@@ -85,8 +96,9 @@ Análisis de reseñas de Netflix usando scraping, NLP y LLMs para generar resúm
 
 ```python
 current_focus = {
-    "learning": ["AI Agents", "MCP Architecture", "Advanced NLP"],
-    "building": ["Trading bots con IA", "Agentes de análisis de datos"],
+    "learning": ["LangGraph", "Advanced AI Agents", "MCP Architecture"],
+    "building": ["APIs con FastAPI", "Agentes LLM multi-modelo", "Trading bots"],
+    "working_with": ["Claude", "OpenAI SDK", "Docker", "JavaScript"],
     "collaborating": "Abierto a proyectos innovadores en ML y IA"
 }
 ```
