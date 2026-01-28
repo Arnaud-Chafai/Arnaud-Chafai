@@ -14,6 +14,19 @@ Científico de datos con experiencia en **Machine Learning**, **NLP** y **desarr
 
 ---
 
+## 📈 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Arnaud-Chafai&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" height="165">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arnaud-Chafai&layout=compact&theme=radical&hide_border=true" alt="Top Languages" height="165">
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Arnaud-Chafai&theme=radical&hide_border=true" alt="GitHub Streak">
+</p>
+
+---
+
 ## 🚀 Proyectos Destacados
 
 ### 🤖 [Agent Database Reader](https://github.com/Arnaud-Chafai/Agent-Database-Reader)
@@ -42,8 +55,8 @@ Análisis de reseñas de Netflix usando scraping, NLP y LLMs para generar resúm
 
 ### Lenguajes
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 
 ### IA & LLMs
 ![Claude](https://img.shields.io/badge/-Claude-191919?style=flat&logo=anthropic&logoColor=white)
@@ -64,20 +77,6 @@ Análisis de reseñas de Netflix usando scraping, NLP y LLMs para generar resúm
 ![Jupyter](https://img.shields.io/badge/-Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
 ![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
-
----
-
-## 📈 GitHub Stats
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Arnaud-Chafai&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Arnaud-Chafai&layout=compact&theme=radical&hide_border=true)
-
-![Streak Stats](https://github-readme-streak-stats.herokuapp.com/?user=Arnaud-Chafai&theme=radical&hide_border=true)
-
-</div>
 
 ---
 
