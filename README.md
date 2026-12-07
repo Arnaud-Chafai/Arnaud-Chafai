@@ -2,11 +2,6 @@
 
 **Data & AI Engineer** en Madrid. Trabajo en la intersección de ingeniería de datos, sistemas agénticos y producto.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/mapa-oscuro.svg">
-  <img src="assets/mapa-claro.svg" alt="Contribuciones del último año" width="100%">
-</picture>
-
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
 ![Bash](https://img.shields.io/badge/-Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
