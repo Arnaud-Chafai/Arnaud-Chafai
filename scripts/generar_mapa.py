@@ -5,11 +5,11 @@ Uso: GITHUB_TOKEN=<cualquier token> python generar_mapa.py <usuario> <carpeta_sa
 """
 import json, os, sys, urllib.request
 
-PALETAS = {
-    "claro":  {"fondo": "#ffffff", "texto": "#59636e", "NONE": "#eff2f5", "FIRST_QUARTILE": "#aceebb",
-               "SECOND_QUARTILE": "#4ac26b", "THIRD_QUARTILE": "#2da44e", "FOURTH_QUARTILE": "#116329"},
-    "oscuro": {"fondo": "#0d1117", "texto": "#9198a1", "NONE": "#151b23", "FIRST_QUARTILE": "#033a16",
-               "SECOND_QUARTILE": "#196c2e", "THIRD_QUARTILE": "#2ea043", "FOURTH_QUARTILE": "#56d364"},
+PALETAS = {  # escala azul de GitHub (Primer)
+    "claro":  {"fondo": "#ffffff", "texto": "#59636e", "NONE": "#eff2f5", "FIRST_QUARTILE": "#b6e3ff",
+               "SECOND_QUARTILE": "#54aeff", "THIRD_QUARTILE": "#0969da", "FOURTH_QUARTILE": "#0a3069"},
+    "oscuro": {"fondo": "#0d1117", "texto": "#9198a1", "NONE": "#151b23", "FIRST_QUARTILE": "#0c2d6b",
+               "SECOND_QUARTILE": "#1158c7", "THIRD_QUARTILE": "#388bfd", "FOURTH_QUARTILE": "#79c0ff"},
 }
 MESES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
 CELDA, PASO, IZQ, ARRIBA = 10, 13, 30, 20
