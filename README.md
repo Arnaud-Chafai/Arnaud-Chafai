@@ -1,6 +1,6 @@
 # Arnaud Chafai
 
-**Data & AI Engineer** en Madrid. Trabajo en la intersección de ingeniería de datos, sistemas agénticos y producto.
+**Data & AI Engineer**. Trabajo en la intersección de ingeniería de datos, sistemas agénticos y producto.
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
